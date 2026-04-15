@@ -1,0 +1,112 @@
+*{
+  font-family: 'Montserrat';
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding-bottom: 50px;
+  position: relative;
+}
+
+input {
+  font-size: 40px;
+  padding: 10px;
+  width: 450px;
+}
+
+.currency {
+  height: 60px;
+  flex: 1;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.currency:hover{
+  cursor: pointer;
+}
+
+.currency-choise {
+  display: flex;
+}
+
+.active {
+  background-color: green;
+}
+
+.dropDown {
+  position: relative;
+  display: inline-block;
+}
+
+.menu {
+  width: 600px;
+  height: 400px;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid #ccc;
+  box-shadow: 1px 1px 15px gray;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.addCur:hover {
+  background-color: lightgreen;
+}
+
+.addCur{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.crossArrow {
+  width: 60px;
+  height: 60px;
+  display: flex;
+}
+
+.crossArrow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 90px;
+}
+
+img:hover {
+  cursor: pointer;
+}
+
+.date{
+  position: absolute;
+  bottom: 0;
+  z-index: -1;
+}
+
+.titles{
+  margin: 0;
+  font-size: 24px;
+}
